@@ -71,18 +71,6 @@ I study **Computer Engineering** at **UFERSA** and build real products — from 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Gil4s/sd-projeto-final">TaskCloud</a></h3>
-      <p>3-tier 100% serverless distributed Kanban platform built on AWS (Amplify, API Gateway, Lambda, and Route 53).</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" />
-        <img src="https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazonaws&logoColor=ff9900" />
-        <img src="https://img.shields.io/badge/Open%20Source-2ea44f?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://imperial-bon-s.vercel.app">Imperial Bonés</a></h3>
       <p>Production e-commerce platform with product catalog, orders, and continuous deployment.</p>
       <p>
@@ -92,6 +80,8 @@ I study **Computer Engineering** at **UFERSA** and build real products — from 
         <img src="https://img.shields.io/badge/Private-30363d?style=flat-square" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://gp-bones.vercel.app">GP-BONES</a></h3>
       <p>Full web platform built with TypeScript and Next.js.</p>
@@ -102,8 +92,6 @@ I study **Computer Engineering** at **UFERSA** and build real products — from 
         <img src="https://img.shields.io/badge/Private-30363d?style=flat-square" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://prismafiles.vercel.app">Prisma Files</a></h3>
       <p>Web tool for fast file compression and format conversion.</p>
@@ -111,15 +99,6 @@ I study **Computer Engineering** at **UFERSA** and build real products — from 
         <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" />
         <a href="https://prismafiles.vercel.app"><img src="https://img.shields.io/badge/Live-00c7b7?style=flat-square&logo=vercel&logoColor=white" /></a>
         <img src="https://img.shields.io/badge/Private-30363d?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://intelinvest-ivory.vercel.app">Intelinvest</a></h3>
-      <p>Analytics and tracking platform for Brazilian real estate fund (FII) investors.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" />
-        <a href="https://intelinvest-ivory.vercel.app"><img src="https://img.shields.io/badge/Live-00c7b7?style=flat-square&logo=vercel&logoColor=white" /></a>
-        <img src="https://img.shields.io/badge/In%20Progress-f0ad4e?style=flat-square&logoColor=white" />
       </p>
     </td>
   </tr>
